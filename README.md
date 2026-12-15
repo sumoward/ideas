@@ -13,3 +13,14 @@ approved AI capacity to solve shared engineering problems.
 This is a planning repository. It contains no application code, integrations,
 or datasets to install or run. The backlog describes proposals, not deployed
 tools or approved access to other systems.
+
+## Documentation
+
+- [Project wiki](https://github.com/sumoward/ideas/wiki)
+- [Contributing](CONTRIBUTING.md)
+- [Security policy](SECURITY.md)
+- [Code of Conduct](CODE_OF_CONDUCT.md)
+
+## Licence
+
+MIT — see [LICENSE](LICENSE).
